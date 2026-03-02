@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -6,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>GO SHOP AFRICA - Boutique en ligne</title>
     <link rel="stylesheet" href="Styles.css">
-    <link rel="stylesheet" href="script.js">
 </head>
 <body>
     <header>
@@ -16,131 +14,152 @@
                 <li><a href="#home">Accueil</a></li>
                 <li><a href="#products">Produits</a></li>
                 <li><a href="#about">À propos</a></li>
+                <li><a href="#faq">FAQ</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </nav>
     </header>
 
-    <header class="hero">
-        <video autoplay muted loop class="hero-video">
+    <section class="hero" id="home">
+        <video autoplay muted loop class="hero-video" playsinline>
             <source src="Vidéo/vidéo.mp4" type="video/mp4">
             Votre navigateur ne supporte pas les vidéos.
         </video>
-        <h1>Bienvenue sur notre boutique</h1>
-    </header>
- 
+        <div class="hero-content">
+            <h2>Bienvenue sur notre boutique</h2>
+            <p>Produits utiles, livraison rapide et paiement sécurisé à la livraison au Bénin.</p>
+            <a href="#products" class="cta-btn">Découvrir les produits</a>
+        </div>
+    </section>
+
     <section class="marketing-arguments">
         <div class="marketing-item">
             <img src="image/image livraison.png" alt="Livraison rapide">
             <h3>Livraison rapide</h3>
-            <p>Nous garantissons une livraison rapide, généralement dans les 24 à 48 heures après votre commande. Pas de longues attentes !</p>
+            <p>Commandes traitées rapidement avec suivi jusqu'à la remise.</p>
         </div>
-         
         <div class="marketing-item">
-            <img src="image/image paiement.jpg" alt="Moyens de paiement variés">
+            <img src="image/image paiement.jpg" alt="Paiement à la livraison">
             <h3>Paiement à la livraison</h3>
-            <p>Payer à la livraison, un processus simple et sécurisé. Vous payez uniquement lorsque vous recevez vos produits.</p>
+            <p>Vous payez seulement après réception de votre commande.</p>
         </div>
-    
         <div class="marketing-item">
             <img src="image/paiement 3fois.jpeg" alt="Paiement en plusieurs fois">
             <h3>Paiement en 2 ou 3 fois</h3>
-            <p>Facilitez votre achat en choisissant le paiement en plusieurs fois. Payez en 2 ou 3 fois selon votre convenance !</p>
+            <p>Option disponible sur les produits éligibles.</p>
         </div>
-    
         <div class="marketing-item">
             <img src="image/support client.jpeg" alt="Support client">
             <h3>Support client 24/7</h3>
-            <p>Notre équipe est disponible 24/7 pour répondre à toutes vos questions et vous offrir l'assistance nécessaire.</p>
+            <p>Une équipe disponible pour vous accompagner à tout moment.</p>
         </div>
     </section>
-    
-  
 
-    <section id="home">
-        <h2>Bienvenue sur GO SHOP AFRICA</h2>
-        <p>Découvrez nos produits de beauté, de cuisine, d'électroménager et bien plus encore !
-            Livraison Gratuite partout au Bénin , Paiement à la livraion
-        </p>
+    <section class="intro">
+        <h2>Nos meilleures offres</h2>
+        <p>Découvrez des produits de maison, bien-être et high-tech à prix compétitifs.</p>
+        <div class="search-container">
+            <input type="text" id="search-bar" placeholder="Rechercher un produit..." aria-label="Rechercher un produit">
+        </div>
     </section>
 
     <section id="products">
         <h2>Nos Produits</h2>
         <div class="product-list">
             <div class="product">
-                <img src="image/produit 1 Pousse cappilaire.png" alt="posse cappilaire">
+                <img src="image/produit 1 Pousse cappilaire.png" alt="Pousse cheveux">
                 <h3>Pousse cheveux</h3>
                 <p>Prix: 7 000 FCFA</p>
                 <button onclick="redirigerPaiement('Pousse cheveux', '7000')">Commander</button>
-
             </div>
             <div class="product">
-                <img src="image/produit 2 ventilateur.png" alt="ventilateur">
+                <img src="image/produit 2 ventilateur.png" alt="Mini ventilateur électrique">
                 <h3>Mini ventilateur électrique</h3>
                 <p>Prix: 9 000 FCFA</p>
-                <button onclick="redirigerPaiement('Mini ventilteur électrique', '9000')">Commander</button>
-
+                <button onclick="redirigerPaiement('Mini ventilateur électrique', '9000')">Commander</button>
             </div>
             <div class="product">
-                <img src="image/produit 3 masseur de pied.avif" alt="masseur de pied">
+                <img src="image/produit 3 masseur de pied.avif" alt="Masseur de pied électrique">
                 <h3>Masseur de pied électrique</h3>
                 <p>Prix: 9 000 FCFA</p>
                 <button onclick="redirigerPaiement('Masseur de pied électrique', '9000')">Commander</button>
-
             </div>
             <div class="product">
-                <img src="image/produit 4 chaise pour bébé.avif" alt="chaise bébé">
-                <h3>Chaise pour BéBé</h3>
+                <img src="image/produit 4 chaise pour bébé.avif" alt="Chaise pour bébé">
+                <h3>Chaise pour bébé</h3>
                 <p>Prix: 20 000 FCFA</p>
-                <button onclick="redirigerPaiement('Chaise pour BéBé', '20000')">Commander</button>
-
+                <button onclick="redirigerPaiement('Chaise pour bébé', '20000')">Commander</button>
             </div>
             <div class="product">
-                <img src="image/produit 5 mini climatiseur.avif" alt="mini climatiseur ">
-                <h3>Mini Climatiseur portable</h3>
+                <img src="image/produit 5 mini climatiseur.avif" alt="Mini climatiseur portable">
+                <h3>Mini climatiseur portable</h3>
                 <p>Prix: 25 000 FCFA</p>
                 <button onclick="redirigerPaiement('Mini climatiseur portable', '25000')">Commander</button>
-
             </div>
             <div class="product">
-                <img src="image/produit 6 mini machine à laver.avif" alt="mini machine à laver">
+                <img src="image/produit 6 mini machine à laver.avif" alt="Mini machine à laver">
                 <h3>Mini machine à laver</h3>
                 <p>Prix: 20 500 FCFA</p>
                 <button onclick="redirigerPaiement('Mini machine à laver', '20500')">Commander</button>
-
             </div>
             <div class="product">
-                <img src="image/produit 7 mini caméra cachée.avif" alt="produit 7">
+                <img src="image/produit 7 mini caméra cachée.avif" alt="Mini caméra cachée">
                 <h3>Mini caméra cachée</h3>
                 <p>Prix: 14 000 FCFA</p>
                 <button onclick="redirigerPaiement('Mini caméra cachée', '14000')">Commander</button>
-
             </div>
             <div class="product">
-                <img src="image/produit 8 mini fer.avif" alt="produit 8">
-                <h3>Mini fer à repasser électrique </h3>
+                <img src="image/produit 8 mini fer.avif" alt="Mini fer à repasser électrique">
+                <h3>Mini fer à repasser électrique</h3>
                 <p>Prix: 10 500 FCFA</p>
                 <button onclick="redirigerPaiement('Mini fer à repasser électrique', '10500')">Commander</button>
+            </div>
         </div>
     </section>
 
-    <a href="https://wa.me/22954561133" class="whatsapp-button" target="_blank">
+    <section id="about">
+        <h2>À propos de GO SHOP AFRICA</h2>
+        <p>GO SHOP AFRICA est une boutique en ligne dédiée aux produits pratiques du quotidien. Notre objectif est de proposer une expérience d'achat simple, rapide et fiable.</p>
+    </section>
+
+    <section id="faq">
+        <h2>FAQ</h2>
+        <details>
+            <summary>En combien de temps je suis livré ?</summary>
+            <p>En général entre 24h et 48h selon la zone de livraison.</p>
+        </details>
+        <details>
+            <summary>Quels modes de paiement acceptez-vous ?</summary>
+            <p>Mobile Money, Orange Money, Carte Bancaire et paiement à la livraison.</p>
+        </details>
+        <details>
+            <summary>Puis-je commander par WhatsApp ?</summary>
+            <p>Oui, le bouton WhatsApp reste disponible en bas à droite de la page.</p>
+        </details>
+    </section>
+
+    <section id="contact">
+        <h2>Contactez-nous</h2>
+        <form id="contactForm">
+            <label for="contactName">Nom :</label>
+            <input type="text" id="contactName" required>
+            <label for="contactEmail">Email :</label>
+            <input type="email" id="contactEmail" required>
+            <label for="contactMessage">Message :</label>
+            <textarea id="contactMessage" required></textarea>
+            <button type="submit">Envoyer</button>
+            <p id="responseMessage" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <a href="https://wa.me/22954561133" class="whatsapp-button" target="_blank" rel="noopener noreferrer">
         💬 Chat WhatsApp
     </a>
-    
 
-    <section id="about">
-        <h2>À propos</h2>
-        <p>Chargement...</p>
-    </section>
-    
-    <section id="contact">
-        <h2>Contact</h2>
-    </section>
-    
     <footer>
         <p>&copy; 2025 GO SHOP AFRICA - Tous droits réservés.</p>
     </footer>
+
     <script src="script.js"></script>
 </body>
 </html>
